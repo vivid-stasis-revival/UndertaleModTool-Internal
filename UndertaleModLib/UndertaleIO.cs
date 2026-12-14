@@ -733,11 +733,32 @@ namespace UndertaleModLib
                 if (length != expectedLength)
                 {
                     int diff = (int)expectedLength - (int)length;
-                    reader.SubmitWarning("WARNING: File specified length " + expectedLength + ", but read only " + length + " (" + diff + " padding?)");
                     if (diff > 0)
+                    {
+                        long paddingStart = reader.Position;
+                        bool isZeroPadding = true;
+
+                        for (int i = 0; i < diff; i++)
+                        {
+                            if (reader.ReadByte() != 0)
+                            {
+                                isZeroPadding = false;
+                                break;
+                            }
+                        }
+
+                        reader.Position = paddingStart;
+                        reader.SubmitWarning(
+                            "WARNING: File specified length " + expectedLength + ", but read only " + length + " (" + diff + " padding?)",
+                            !isZeroPadding
+                        );
                         reader.Position += (uint)diff;
+                    }
                     else
+                    {
+                        reader.SubmitWarning("WARNING: File specified length " + expectedLength + ", but read only " + length + " (" + diff + " padding?)");
                         throw new IOException("Read underflow");
+                    }
                 }
             }
         }

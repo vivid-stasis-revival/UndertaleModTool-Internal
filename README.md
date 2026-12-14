@@ -1,5 +1,15 @@
 # UndertaleModTool
 
+> **Internal fork maintained by vivid-stasis-revival for BVOClient.**
+> [UndertaleModTool](https://github.com/UnderminersTeam/UndertaleModTool) was originally created by [krzys-h](https://github.com/krzys-h) and developed by the [UnderminersTeam contributors](https://github.com/UnderminersTeam/UndertaleModTool/graphs/contributors).
+> This fork is based on [`6f5db194`](https://github.com/UnderminersTeam/UndertaleModTool/commit/6f5db1947e288a7c59603388371d59e17e71c3aa). See the [original license](LICENSE.txt).
+>
+> BVO uses an internal Underanalyzer submodule and includes two patches from [VSML](https://github.com/nphuracm/vsml).
+>
+> - [Child script index alignment](https://github.com/nphuracm/vsml/commit/f2ece9cebe4f12cb4c412323c92287d932655a92) by nphuracm.
+> - [Zero-padding warning handling](https://github.com/nphuracm/vsml/commit/1c59909cad5e4e639ba1f8edf88f9f35f2fe3aaa) included in saturnalorbit’s cross-platform commit.
+
+
 [![Underminers Discord](https://img.shields.io/discord/566861759210586112?label=Discord&logo=discord&logoColor=white)](https://discord.gg/hnyMDypMbN) [![GitHub](https://img.shields.io/github/license/UnderminersTeam/UndertaleModTool?logo=github)](https://github.com/UnderminersTeam/UndertaleModTool/blob/master/LICENSE.txt)
 
 The most complete tool for modding, decompiling and unpacking Undertale (and other GameMaker games!)
